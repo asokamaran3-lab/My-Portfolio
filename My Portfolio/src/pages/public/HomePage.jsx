@@ -1,16 +1,14 @@
-
-import Header from "../../components/Header";
+import ContactSection from "../../components/ContactSection";
 import Hero from "../../components/Hero";
 import ProfessionalField from "../../components/ProfessionalField";
-import AboutSection from "../../components/AboutSection";
 import ServicesSection from "../../components/ServicesSection";
+import { BookOpen, Handshake, CodeXml } from "lucide-react";
 
 export default function HomePage() {
   return (
     <>
-      <Header />
-
-      <main>
+  
+      <main className="min-h-screen bg-[#0B1F33] text-white">
         {/* Hero Section */}
         <Hero />
 
@@ -22,27 +20,30 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <ProfessionalField
+              icon={BookOpen}
               title="English Teacher"
-              description="Dedicated to fostering a love for literature and language."
+              description="Helping learners grow with confidence."
             />
 
             <ProfessionalField
+            icon={Handshake}
               title="Case Management Professional"
-              description="Skilled in organizing and managing complex cases with attention to detail."
+              description="Connecting people with the support they need."
             />
 
             <ProfessionalField
+              icon={CodeXml}
               title="Full-Stack Developer"
-              description="Proficient in building scalable web applications from frontend to backend."
+              description="Building useful web apps from idea to launch."
             />
           </div>
         </section>
 
-        {/* About Section */}
-        <AboutSection />
+   
 
         {/* Services Section */}
         <ServicesSection />
+        <ContactSection />
       </main>
     </>
   );
